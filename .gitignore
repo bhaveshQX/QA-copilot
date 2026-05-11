@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Next.js
+.next/
+out/
+build/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Databases & Data
+postgres_data/
+redis_data/
+vector_data/
+data/
+*.db
+*.log
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.turbo/
